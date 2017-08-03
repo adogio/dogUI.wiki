@@ -1,5 +1,3 @@
-# Dogui for Vue
-
 ## Install
 
 ### Cdn requirments
