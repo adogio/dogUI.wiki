@@ -1,1 +1,1 @@
-[aodgio](adog.io)
+[aodgio](http://adog.io)
